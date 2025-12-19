@@ -1,0 +1,16 @@
+name: mynotes_auth
+description: A simple Flutter Firebase Auth app.
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^1.1.1
+  firebase_core: ^2.25.4
+  firebase_auth: ^4.17.9
+  cloud_firestore: ^4.15.0
+
+flutter:
+  uses-material-design: true
